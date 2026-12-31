@@ -1,0 +1,112 @@
+{
+  "analysis": "frames",
+  "budget_ms": 16.67,
+  "candidate_minus_baseline": {
+    "median_ms": -3.0,
+    "over_budget_percent": -33.334,
+    "p95_ms": -6.0
+  },
+  "conditions": {
+    "baseline": {
+      "across_runs": {
+        "median_ms": {
+          "max": 19.0,
+          "median": 18.0,
+          "min": 16.0
+        },
+        "over_budget_percent": {
+          "max": 66.667,
+          "median": 66.667,
+          "min": 33.333
+        },
+        "p95_ms": {
+          "max": 32.0,
+          "median": 26.0,
+          "min": 25.0
+        }
+      },
+      "run_count": 3,
+      "runs": {
+        "01": {
+          "frames": 3,
+          "maximum_ms": 26.0,
+          "median_ms": 18.0,
+          "over_budget_count": 2,
+          "over_budget_percent": 66.667,
+          "p95_ms": 26.0
+        },
+        "02": {
+          "frames": 3,
+          "maximum_ms": 32.0,
+          "median_ms": 19.0,
+          "over_budget_count": 2,
+          "over_budget_percent": 66.667,
+          "p95_ms": 32.0
+        },
+        "03": {
+          "frames": 3,
+          "maximum_ms": 25.0,
+          "median_ms": 16.0,
+          "over_budget_count": 1,
+          "over_budget_percent": 33.333,
+          "p95_ms": 25.0
+        }
+      },
+      "three_run_target_met": true
+    },
+    "candidate": {
+      "across_runs": {
+        "median_ms": {
+          "max": 17.0,
+          "median": 15.0,
+          "min": 14.0
+        },
+        "over_budget_percent": {
+          "max": 66.667,
+          "median": 33.333,
+          "min": 33.333
+        },
+        "p95_ms": {
+          "max": 23.0,
+          "median": 20.0,
+          "min": 18.0
+        }
+      },
+      "run_count": 3,
+      "runs": {
+        "01": {
+          "frames": 3,
+          "maximum_ms": 20.0,
+          "median_ms": 14.0,
+          "over_budget_count": 1,
+          "over_budget_percent": 33.333,
+          "p95_ms": 20.0
+        },
+        "02": {
+          "frames": 3,
+          "maximum_ms": 23.0,
+          "median_ms": 17.0,
+          "over_budget_count": 2,
+          "over_budget_percent": 66.667,
+          "p95_ms": 23.0
+        },
+        "03": {
+          "frames": 3,
+          "maximum_ms": 18.0,
+          "median_ms": 15.0,
+          "over_budget_count": 1,
+          "over_budget_percent": 33.333,
+          "p95_ms": 18.0
+        }
+      },
+      "three_run_target_met": true
+    }
+  },
+  "limitations": [
+    "Input durations must use the same measurement method and matched workloads.",
+    "Over-budget frame-duration proxy is not Android's actual missed-vsync rate.",
+    "Per-run p95 uses nearest rank; across-run median weights each run equally.",
+    "No automatic pass/fail or causal attribution; sample counts and missing runs matter."
+  ],
+  "tool_version": "0.1.0"
+}

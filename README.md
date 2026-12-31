@@ -1,4 +1,4 @@
-# HOPE Diagnostics — v0.1.0 review candidate
+# HOPE Diagnostics — experimental v0.1.0
 
 Read-only, offline analysis of Android/Linux diagnostic records, inspired by
 Project HOPE's published research methodology:
@@ -119,7 +119,7 @@ validate signatures or inspect kernel binaries.
 
 ## Release status
 
-This is an unpublished review candidate. The standalone toolkit is licensed
+This is a publicly available experimental prototype (v0.1.0), not a production-ready tool. The standalone toolkit is licensed
 under the [MIT License](LICENSE) with maintainer approval, to the extent rights
 in the new material apply. No license for upstream kernel code, private
 research archives or third-party materials is implied. The toolkit does not

@@ -1,0 +1,15 @@
+{
+  "analysis": "artifact",
+  "checks": {
+    "sha256_match": null,
+    "size_match": null
+  },
+  "limitations": [
+    "Only byte integrity against supplied expectations is checked.",
+    "A match does not establish trusted provenance, successful compilation or runtime safety."
+  ],
+  "sha256": "c46596757f48457b091c3148be175f1f8e19732131e734a8f75b7deb46113c45",
+  "size_bytes": 51,
+  "status": "UNVERIFIED",
+  "tool_version": "0.1.0"
+}

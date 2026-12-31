@@ -1,6 +1,8 @@
 # Suggested 90-day toolkit roadmap
 
-This is a proposal, not a report of completed real-device work.
+This is a proposal. A preliminary offline validation using archived device
+records is already documented in [ARCHIVED_DEVICE_VALIDATION.md](ARCHIVED_DEVICE_VALIDATION.md).
+Fresh live-device capture and repeated comparisons remain future work.
 
 | Period | Task | Acceptance evidence |
 |---|---|---|

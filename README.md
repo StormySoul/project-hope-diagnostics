@@ -119,9 +119,10 @@ validate signatures or inspect kernel binaries.
 
 ## Release status
 
-This is an unpublished review candidate. Proposed license: MIT for the new
-standalone toolkit only, subject to the maintainer's approval and a rights
-review. No license for upstream kernel code is implied. The toolkit does not
+This is an unpublished review candidate. The standalone toolkit is licensed
+under the [MIT License](LICENSE) with maintainer approval, to the extent rights
+in the new material apply. No license for upstream kernel code, private
+research archives or third-party materials is implied. The toolkit does not
 embed or redistribute upstream kernel code.
 
 See [ROADMAP.md](ROADMAP.md), [VALIDATION.md](VALIDATION.md) and

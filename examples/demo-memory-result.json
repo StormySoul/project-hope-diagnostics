@@ -1,0 +1,32 @@
+{
+  "analysis": "memory",
+  "available_percent": 31.667,
+  "limitations": [
+    "Snapshot only; logical swap is not physical RAM.",
+    "Swap backing and cause of memory pressure are not inferred.",
+    "PSI absent or unmeasured is not evidence of zero pressure."
+  ],
+  "meminfo_kib": {
+    "MemAvailable": 1900000,
+    "MemTotal": 6000000,
+    "SwapFree": 2500000,
+    "SwapTotal": 4000000
+  },
+  "missing_fields": [],
+  "psi": {
+    "full": {
+      "avg10": 0.0,
+      "avg300": 0.01,
+      "avg60": 0.01,
+      "total_us": 9000
+    },
+    "some": {
+      "avg10": 0.24,
+      "avg300": 0.09,
+      "avg60": 0.16,
+      "total_us": 120000
+    }
+  },
+  "swap_used_kib": 1500000,
+  "tool_version": "0.1.0"
+}

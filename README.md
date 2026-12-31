@@ -6,8 +6,11 @@ https://github.com/StormySoul/project-hope-public
 
 This is a new, AI-assisted prototype prepared for maintainer review. It contains
 no original kernel source, private logs, device identifiers or financial data.
-It has not yet been tested on a physical Android device. Example files are
-entirely synthetic; example results are demonstrations, not HOPE benchmarks.
+Selected archived real-device records have been processed offline: memory, frame
+timing and build-metadata integrity checks. No fresh on-device session or
+independent capture verification was performed. See [archived device-data
+validation](ARCHIVED_DEVICE_VALIDATION.md). Example files remain entirely
+synthetic; example results are demonstrations, not HOPE benchmarks.
 
 ## What it does
 

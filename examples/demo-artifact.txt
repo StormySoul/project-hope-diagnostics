@@ -1,0 +1,1 @@
+SYNTHETIC artifact for hashing demonstration only.
